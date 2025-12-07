@@ -3,7 +3,6 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/dev-keshav">LinkedIn</a> •
-  <a href="https://github.com/dev-keshav-raj">GitHub</a> •
   <a href="mailto:buildwithkeshav@gmail.com">Email</a>
 </p>
 
