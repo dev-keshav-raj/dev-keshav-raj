@@ -1,73 +1,289 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=500&lines=Hi+%F0%9F%91%8B%2C+I'm+Keshav+Raj;Mobile+Application+Engineer;Android+(Kotlin+%2B+Compose);Cross-Platform+(Flutter+%2B+KMP)" alt="Typing SVG" />
 
-  <p align="center">
-    <a href="https://linkedin.com/in/dev-keshav"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="mailto:buildwithkeshav@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-    <a href="https://github.com/dev-keshav-raj"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  </p>
-</div>
+# 👋 Hi, I'm Keshav Raj
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=100&section=header"/>
+### 🚀 Mobile Application Engineer | Android • Flutter • KMP • AI Integration
 
-### 🚀 About Me
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Android+Developer+(Kotlin+%2B+Compose);Flutter+Developer;Kotlin+Multiplatform+(KMP);AI+Powered+Mobile+Applications;Real-Time+Streaming+Solutions;Building+Scalable+Mobile+Products" />
 
-I am a production-focused **Mobile Engineer** building low-latency, scalable native and cross-platform applications[cite: 1].
-
-- 💼 **Associate Software Developer 1** at **HealBridge Private Limited**[cite: 1]
-- 📱 Developing native **Android (Kotlin, Jetpack Compose)** and cross-platform **Flutter/Dart** apps[cite: 1]
-- ⚡ Focused on low-latency streaming (<300ms)[cite: 1], binary platform channels[cite: 1], and local-first architectures
-- 🎓 **Master of Computer Applications (MCA)** graduate from Sikkim Manipal Institute of Technology[cite: 1]
-- 📍 Based in **Noida, UP, India**[cite: 1]
-
----
-
-### 🛠 Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=kotlin,flutter,dart,androidstudio,java,swift,python,sqlite,mongodb,git,github,postman" />
+<p>
+  <a href="mailto:buildwithkeshav@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/dev-keshav">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/dev-keshav-raj">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | Kotlin, Dart, Java, Python, SQL[cite: 1] |
-| **Mobile & Frameworks** | Flutter, Jetpack Compose, Kotlin Multiplatform (KMP), Android SDK, iOS[cite: 1] |
-| **Architecture & State** | MVVM, Clean Architecture[cite: 1], Riverpod[cite: 1], BLoC[cite: 1], Coroutines[cite: 1], Flow |
-| **Storage & Data** | Room DB[cite: 1], SQLite[cite: 1], Supabase[cite: 1], MongoDB[cite: 1], REST APIs[cite: 1] |
-| **Media & Tooling** | ExoPlayer[cite: 1], Custom Painter[cite: 1], Platform Channels[cite: 1], Xcode[cite: 1], Android Studio[cite: 1] |
+</div>
 
 ---
 
-### 🌟 Featured Projects
+# 💫 About Me
 
-- 🧠 **MindFlow (AI-Powered Visual Mapping)** — Local-first infinite-canvas mind mapper using Riverpod and Google Gemini AI, leveraging Custom Painter vector layers to reduce memory footprint[cite: 1].
-- 💳 **Personal Finance Tracker** — Offline-first budgeting app handling 1,000+ monthly entries with Room DB, sub-200ms query profiling, and vector PDF exports[cite: 1].
-- 📹 **RTSP Streaming Client** — Low-latency (<300ms) media receiver powered by Kotlin, Jetpack Compose, and custom ExoPlayer pipeline controls[cite: 1].
-- 🖥 **ScreenCast (macOS to Android)** — High-throughput desktop display mirroring over USB Type-C using custom binary platform channels[cite: 1].
+🔹 Associate Software Developer 1
+
+🔹 Mobile Engineer specializing in Android & Flutter
+
+🔹 Building production-grade mobile applications
+
+🔹 Experience with Kotlin, Jetpack Compose, Flutter, Dart & KMP
+
+🔹 Strong focus on performance optimization and scalable architecture
+
+🔹 Building AI-powered mobile applications using Gemini AI
+
+🔹 Experience with RTSP streaming, ExoPlayer, MediaRecorder & Platform Channels
+
+🔹 Passionate about low-latency systems and real-time communication
+
+🎓 MCA Graduate — Sikkim Manipal Institute of Technology
+
+📍 Noida, Uttar Pradesh, India
 
 ---
 
-### 📊 GitHub Activity
+# 🛠 Tech Stack
+
+## Mobile Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=kotlin,flutter,dart,androidstudio,java,swift" />
+</p>
+
+### Languages
+
+- Kotlin
+- Dart
+- Java
+- Python
+- SQL
+- JavaScript
+
+### Frameworks & SDKs
+
+- Flutter
+- Jetpack Compose
+- Android SDK
+- Kotlin Multiplatform (KMP)
+- Material Design 3
+
+### Architecture
+
+- MVVM
+- Clean Architecture
+- Repository Pattern
+- SOLID Principles
+- Dependency Injection
+
+### State Management
+
+- Riverpod
+- BLoC
+- Provider
+- StateFlow
+- Flow
+- Coroutines
+
+### Databases
+
+- Room Database
+- SQLite
+- MongoDB
+- Supabase
+- PostgreSQL
+
+### Backend & APIs
+
+- REST APIs
+- JSON Serialization
+- Authentication Systems
+- Node.js
+- Express.js
+
+### Tools
+
+- Android Studio
+- Xcode
+- Git
+- GitHub
+- Postman
+- Firebase
+- VS Code
+
+---
+
+# 🚀 Featured Projects
+
+## 🧠 MindFlow AI
+
+AI-powered visual mind mapping application built using Flutter and Gemini AI.
+
+### Features
+
+- Infinite canvas rendering
+- AI-generated mind maps
+- Google Gemini integration
+- Riverpod state management
+- Local-first architecture
+- Optimized memory usage
+
+**Tech Stack**
+
+`Flutter` `Riverpod` `Gemini AI` `CustomPainter`
+
+---
+
+## 💰 Personal Finance Tracker
+
+Offline-first budgeting and expense management application.
+
+### Features
+
+- Room Database
+- PDF Report Export
+- Analytics Dashboard
+- Monthly Reports
+- Transaction Categorization
+- Fast Local Queries
+
+**Tech Stack**
+
+`Kotlin` `Jetpack Compose` `Room DB` `SQLite`
+
+---
+
+## 📹 RTSP Streaming Application
+
+Ultra low-latency video streaming application.
+
+### Features
+
+- RTSP Streaming
+- ExoPlayer Integration
+- Media Recording
+- Screenshot Capture
+- Frame Processing
+- Sub 300ms Latency
+
+**Tech Stack**
+
+`Kotlin` `Compose` `ExoPlayer` `MediaRecorder`
+
+---
+
+## 🖥 ScreenCast
+
+macOS to Android display mirroring solution.
+
+### Features
+
+- USB Type-C Communication
+- Binary Platform Channels
+- Real-time Screen Streaming
+- High Throughput Data Transfer
+- Native Integration
+
+**Tech Stack**
+
+`Flutter` `Android` `macOS` `Platform Channels`
+
+---
+
+## 🏥 HealBridge
+
+Healthcare services platform.
+
+### Features
+
+- Medicine Ordering
+- Lab Test Booking
+- Nursing Services
+- Authentication System
+- Secure REST APIs
+- Cross-platform Support
+
+**Tech Stack**
+
+`Flutter` `Node.js` `MongoDB`
+
+---
+
+# 📚 Currently Learning
+
+- Kotlin Multiplatform (KMP)
+- Advanced Flutter Architecture
+- AI Integration in Mobile Apps
+- System Design
+- iOS Native Development
+- WebRTC
+- Cloud Infrastructure
+
+---
+
+# 🏆 Achievements
+
+✅ Built multiple production-ready Flutter applications
+
+✅ Developed low-latency RTSP streaming systems
+
+✅ Created AI-powered mobile products
+
+✅ Designed scalable MVVM architectures
+
+✅ Experience across Android, iOS and macOS ecosystems
+
+---
+
+# 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dev-keshav-raj&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-keshav-raj&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=dev-keshav-raj&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-keshav-raj&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=dev-keshav-raj&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+<img src="https://streak-stats.demolab.com?user=dev-keshav-raj&theme=tokyonight&hide_border=true"/>
+
 </div>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-keshav-raj/dev-keshav-raj/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-keshav-raj/dev-keshav-raj/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Snake Animation" src="https://raw.githubusercontent.com/dev-keshav-raj/dev-keshav-raj/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=90&section=footer"/>
+# 🌐 Connect With Me
+
+<p align="left">
+<a href="mailto:buildwithkeshav@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/dev-keshav">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/dev-keshav-raj">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+---
+
+# 💡 Fun Fact
+
+I enjoy building scalable mobile applications, experimenting with AI solutions, optimizing performance, exploring cybersecurity, and working on real-time streaming technologies.
+
+---
 
 <div align="center">
-  <b>Let's build something scalable!</b> Reach me at <a href="mailto:buildwithkeshav@gmail.com">buildwithkeshav@gmail.com</a>[cite: 1].
+
+### ⭐ If you like my work, consider starring my repositories!
+
+**"Building products that scale, perform, and create impact."**
+
 </div>
